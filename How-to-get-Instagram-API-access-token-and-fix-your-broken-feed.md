@@ -1,3 +1,9 @@
+**THIS GUIDE IS NOT LONGER VALID DUE TO INSTAGRAM PLATFORM CHANGES.**
+
+[Please refer to the new guide.](https://github.com/adrianengine/jquery-spectragram/wiki/Register-on-Instagram-Basic-Display-API-and-get-an-Access-Token)
+
+---
+
 Instagram changed up the API to require Access Tokens to use even the most basic ‘media’ endpoint requests. 
 
 If you already have an access token, any access token that you have generated so far does not contain these new scopes, so you will need to re-authenticate your users with the new scopes. If you don't do that, old access tokens will not work with the endpoints that require the new scopes, but will continue to work for all other endpoints.
