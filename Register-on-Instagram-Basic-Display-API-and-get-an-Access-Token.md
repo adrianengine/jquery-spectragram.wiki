@@ -30,27 +30,13 @@ Click **Basic Display**, scroll to the bottom of the page, then click **Create N
 
 In the form that appears, complete each section using the guidelines below.
 
-### Display Name
-
-Enter the name of the Facebook app you just created.
-
-### Valid OAuth Redirect URIs
-
-Enter your website’s URL.
-
-For example: `https://socialsizzle.heroku.com/auth/`
-
-### Deauthorize Callback URL
-
-Enter your website’s URL again.
-
-### Data Deletion Request Callback URL
-
-Enter your website’s URL once again.
-
-### App Review
-
-Skip this section.
+| Field                                  	| Action                                                                         	|
+|----------------------------------------	|--------------------------------------------------------------------------------	|
+| **Display Name**                       	| Enter the name of the Facebook app you just created.                           	|
+| **Valid OAuth Redirect URIs**          	| Enter your website’s URL. For example: `https://socialsizzle.heroku.com/auth/` 	|
+| **Deauthorize Callback URL**           	| Enter your website’s URL again.                                                	|
+| **Data Deletion Request Callback URL** 	| Enter your website’s URL once again.                                           	|
+| **App Review**                         	| Skip this section.                                                             	|
 
 ## Step 3: Add an Instagram Test User
 
